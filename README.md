@@ -13,15 +13,6 @@ An intelligent system is required that can automatically analyze a product descr
 • Suggest mandatory certification requirements, where applicable (e.g., BIS Product Certification, CRS, Hallmarking).
 • Support multilingual input and natural language queries.                                                                   build exactly what is mentioned in the image , wire the backend and the database [ i'll provide for the indian standards and also store user data for registration and further login in the future, use name of the application under the logo as BharatStandAI.
 
-This project was built with [Lovable](https://lovable.dev).
-
-## Build with Lovable
-
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/124f53fb-1ffb-46ea-9ae0-ee7d4f7d993a).
-
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
 
 ## Development
 
